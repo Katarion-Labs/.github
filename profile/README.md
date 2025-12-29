@@ -51,7 +51,7 @@ Access, cloning, or sharing code is strictly for authorized contributors.
 
 ## About KATARION
 
-KatarionLabs is part of the KATARION ecosystem. To see our public-facing work and community projects, visit the main [KATARION organization](https://github.com/katarion).
+KatarionLabs is part of the KATARION ecosystem. To see our public-facing work and community projects, visit the main [KATARION](https://github.com/katarion).
 
 ---
 
